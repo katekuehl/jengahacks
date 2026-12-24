@@ -23,4 +23,9 @@ jobs:
           node-version: "22"
           cache: npm
       - run: npm ci
-      - name: Lint\n        run: npm run lint\n      - name: Unit tests\n        run: npm run test:run\n      - name: Build\n        run: npm run build\n
+      - name: Lint
+        run: npm run lint
+      - name: Unit tests
+        run: npm run test:run
+      - name: Build
+        run: npm run build
