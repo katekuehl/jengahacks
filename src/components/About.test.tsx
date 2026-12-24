@@ -27,9 +27,9 @@ describe("About", () => {
   it("should have correct links for feature cards", () => {
     render(<About />);
     
-    // Build & Ship -> /#register
+    // Build & Ship -> /#schedule
     const buildCard = screen.getByText("Build & Ship").closest("a");
-    expect(buildCard).toHaveAttribute("href", "/#register");
+    expect(buildCard).toHaveAttribute("href", "/#schedule");
 
     // Network -> /judges-mentors
     const networkCard = screen.getByText("Network").closest("a");

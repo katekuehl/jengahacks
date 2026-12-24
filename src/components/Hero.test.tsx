@@ -36,7 +36,7 @@ describe("Hero", () => {
   it("should have correct href for Register Now button", () => {
     render(<Hero />);
     const registerButton = screen.getByText("Register Now").closest("a");
-    expect(registerButton).toHaveAttribute("href", "#register");
+    expect(registerButton).toHaveAttribute("href", "https://lu.ma/3uot4p9w");
   });
 
   it("should have correct href for Learn More button", () => {
