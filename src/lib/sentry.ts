@@ -80,7 +80,7 @@ export const initSentry = () => {
       
       // Also filter by error message in the event itself
       if (event.message) {
-        const message = typeof event.message === 'string' ? event.message : event.message.formatted || '';
+        const message = event.message || '';
         if (message.includes("Blocked a frame") && 
             (message.includes("google.com") || message.includes("recaptcha"))) {
           return null;
