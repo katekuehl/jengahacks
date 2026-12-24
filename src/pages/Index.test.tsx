@@ -19,8 +19,8 @@ vi.mock("@/components/Sponsors", () => ({
   default: () => <section data-testid="sponsors">Sponsors</section>,
 }));
 
-vi.mock("@/components/Registration", () => ({
-  default: () => <section data-testid="registration">Registration</section>,
+vi.mock("@/components/Schedule", () => ({
+  default: () => <section data-testid="schedule">Schedule</section>,
 }));
 
 vi.mock("@/components/Footer", () => ({
@@ -42,7 +42,7 @@ describe("Index Page", () => {
     expect(await screen.findByTestId("hero")).toBeInTheDocument();
     expect(await screen.findByTestId("about")).toBeInTheDocument();
     expect(await screen.findByTestId("sponsors")).toBeInTheDocument();
-    expect(await screen.findByTestId("registration")).toBeInTheDocument();
+    expect(await screen.findByTestId("schedule")).toBeInTheDocument();
     expect(await screen.findByTestId("footer")).toBeInTheDocument();
   });
 
