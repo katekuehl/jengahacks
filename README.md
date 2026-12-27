@@ -53,3 +53,7 @@ CI runs all four on every pull request. The browser tests run separately with `p
 | `src/content/` | Blog posts in each language |
 | `src/lib/` | Supabase queries, translations, logging and other helpers |
 | `scripts/` | Database and file backups. See [scripts/README.md](scripts/README.md) |
+
+## License
+
+All rights reserved. This project is not open source. See [LICENSE](LICENSE).
