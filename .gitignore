@@ -58,3 +58,7 @@ coverage
 
 # Sentry Config File
 .env.sentry-build-plugin
+playwright-report/
+test-results/
+bun.lockb
+package-lock.json
